@@ -1,1 +1,1 @@
-Welcome to the expertiza wiki!
+The [Expertiza wiki](http://wikis.lib.ncsu.edu/index.php/Expertiza) is hosted by NC State libraries.
