@@ -1,1 +1,0 @@
-* [Common Merging Idioms in Expertiza](Git/MergingIdioms)
