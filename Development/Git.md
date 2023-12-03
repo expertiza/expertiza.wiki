@@ -1,1 +1,1 @@
-* [Git Idioms Used with Expertiza](Development/Git/Idioms)
+* [Git Idioms Used with Expertiza](Idioms)
